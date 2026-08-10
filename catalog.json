@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "animations-v1",
+  "packVersion": "animations-v2",
   "assets": [
     {
       "id": "seated_side_stretch",
@@ -10,6 +10,46 @@
       "releaseFile": "seated_side_stretch.webp",
       "byteLength": 516820,
       "sha256": "666d8eb52452f27d57886c2c59a6c461a9470386ac62b81ea5d6a848a1807f2f",
+      "durationMs": 6550
+    },
+    {
+      "id": "shoulder_roll",
+      "category": "upperBody",
+      "posture": "seated",
+      "format": "animated_webp",
+      "releaseFile": "shoulder_roll.webp",
+      "byteLength": 504540,
+      "sha256": "cac899c2d766e8639b8060313f891d6b818cbd503f02fb71fdb1b7d0c85a96d1",
+      "durationMs": 6550
+    },
+    {
+      "id": "seated_ankle_circle",
+      "category": "lowerBody",
+      "posture": "seated",
+      "format": "animated_webp",
+      "releaseFile": "seated_ankle_circle.webp",
+      "byteLength": 494654,
+      "sha256": "ce63ce54d7b01c9f4dc625bff0c51d51410a8cdf53b3bd420395642eafc15119",
+      "durationMs": 6550
+    },
+    {
+      "id": "seated_knee_extension",
+      "category": "lowerBody",
+      "posture": "seated",
+      "format": "animated_webp",
+      "releaseFile": "seated_knee_extension.webp",
+      "byteLength": 502216,
+      "sha256": "1741e1c4d5d4fa8b3ebd914efb6d9d68d028d33c61b7b77d5e490c15b2484c9e",
+      "durationMs": 6550
+    },
+    {
+      "id": "office_walk",
+      "category": "lowerBody",
+      "posture": "walking",
+      "format": "animated_webp",
+      "releaseFile": "office_walk.webp",
+      "byteLength": 407630,
+      "sha256": "8355c998bfa2a5b4a32ef069ee1e60720629ca0ebfe7d23b5c86652a6a0f746a",
       "durationMs": 6550
     }
   ]
