@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "animations-v1",
+  "packVersion": "animations-v3",
   "assets": [
     {
       "id": "seated_side_stretch",
@@ -8,9 +8,9 @@
       "posture": "seated",
       "format": "animated_webp",
       "releaseFile": "seated_side_stretch.webp",
-      "byteLength": 516820,
-      "sha256": "666d8eb52452f27d57886c2c59a6c461a9470386ac62b81ea5d6a848a1807f2f",
-      "durationMs": 6550
+      "byteLength": 7969460,
+      "sha256": "d9e83923e98f49bd4272ec55d1d16b76d3d5dfc41b9137867397fc80c287a0f2",
+      "durationMs": 8000
     }
   ]
 }
